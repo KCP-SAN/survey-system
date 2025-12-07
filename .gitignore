@@ -50,3 +50,6 @@ coverage/
 
 # その他
 .cache/
+
+# TypeScript
+*.tsbuildinfo
